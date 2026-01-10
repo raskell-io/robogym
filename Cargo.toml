@@ -1,0 +1,71 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/robogym-core",
+    "crates/robogym-physics",
+    "crates/robogym-ml",
+    "crates/robogym-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/raskell-io/robogym"
+
+[workspace.dependencies]
+# Internal crates
+robogym-core = { path = "crates/robogym-core" }
+robogym-physics = { path = "crates/robogym-physics" }
+robogym-ml = { path = "crates/robogym-ml" }
+robogym-ui = { path = "crates/robogym-ui" }
+
+# Bevy ecosystem
+bevy = "0.15"
+bevy_rapier3d = "0.28"
+bevy_egui = "0.31"
+
+# ML
+burn = "0.16"
+burn-ndarray = "0.16"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Utils
+rand = "0.8"
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+
+# WASM
+wasm-bindgen = "0.2"
+web-sys = "0.3"
+console_error_panic_hook = "0.1"
+
+[package]
+name = "robogym"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+robogym-core.workspace = true
+robogym-physics.workspace = true
+robogym-ml.workspace = true
+robogym-ui.workspace = true
+bevy.workspace = true
+bevy_rapier3d.workspace = true
+bevy_egui.workspace = true
+rand.workspace = true
+nalgebra.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen.workspace = true
+console_error_panic_hook.workspace = true
+
+[profile.release]
+lto = true
+opt-level = 3
+
+[profile.release-wasm]
+inherits = "release"
+opt-level = "s"

@@ -1,0 +1,10 @@
+[package]
+name = "robogym-core"
+version.workspace = true
+edition.workspace = true
+description = "Core abstractions for RoboGym - robots, sensors, actuators, environments"
+
+[dependencies]
+serde.workspace = true
+nalgebra.workspace = true
+rand.workspace = true

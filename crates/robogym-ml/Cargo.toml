@@ -1,0 +1,12 @@
+[package]
+name = "robogym-ml"
+version.workspace = true
+edition.workspace = true
+description = "Machine learning infrastructure for RoboGym - policies and training"
+
+[dependencies]
+robogym-core.workspace = true
+burn.workspace = true
+burn-ndarray.workspace = true
+serde.workspace = true
+rand.workspace = true

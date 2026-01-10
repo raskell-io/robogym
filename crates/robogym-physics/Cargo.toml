@@ -1,0 +1,11 @@
+[package]
+name = "robogym-physics"
+version.workspace = true
+edition.workspace = true
+description = "Physics integration for RoboGym using Rapier3D"
+
+[dependencies]
+robogym-core.workspace = true
+bevy.workspace = true
+bevy_rapier3d.workspace = true
+nalgebra.workspace = true

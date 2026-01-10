@@ -1,0 +1,25 @@
+# Rust
+/target/
+Cargo.lock
+
+# WASM build output
+/web/robogym.js
+/web/robogym_bg.wasm
+/web/robogym.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assets (generated)
+/assets/models/*.glb
+
+# Logs
+*.log
