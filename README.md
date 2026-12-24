@@ -1,13 +1,8 @@
 <p align="center">
-  <img src=".github/brand/robogym-icon.svg" alt="" width="96" height="96">
+  <a href="https://github.com/raskell-io/robogym">
+    <img src=".github/assets/banner.png" alt="robogym, a robotics simulator: Train robotic agents in your browser." width="100%">
+  </a>
 </p>
-
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/robogym-wordmark-dark.svg">
-    <img alt="robogym" src=".github/brand/robogym-wordmark-light.svg" height="56">
-  </picture>
-</h1>
 
 <p align="center">
   <em>Train robotic agents in your browser.</em>
